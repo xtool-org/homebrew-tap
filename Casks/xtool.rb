@@ -8,7 +8,7 @@ cask "xtool" do
   homepage "https://github.com/xtool-org/xtool"
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "xtool.app"
   binary "#{appdir}/xtool.app/Contents/Resources/bin/xtool"
