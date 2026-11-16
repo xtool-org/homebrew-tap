@@ -13,5 +13,7 @@ cask "xtool@beta" do
   app "xtool.app"
   binary "#{appdir}/xtool.app/Contents/Resources/bin/xtool"
 
-  zap trash: "~/.config/xtool/"
+  zap trash: [
+    "~/.config/xtool/",
+  ]
 end
