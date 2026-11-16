@@ -1,13 +1,13 @@
 cask "xtool" do
-  version :latest
-  sha256 :no_check
+  version "1.24.0"
+  sha256 "a56e98d69dea02a97a17e609f0ae8771c57ffaab23f1d62513fd9ada222026b3"
 
-  url "https://github.com/xtool-org/xtool/releases/latest/download/xtool.app.zip"
+  url "https://github.com/xtool-org/xtool/releases/download/#{version}/xtool.app.zip"
   name "xtool"
   desc "Cross-platform Xcode replacement"
   homepage "https://github.com/xtool-org/xtool"
 
-  auto_updates true
+  conflicts_with cask: "xtool@beta"
   depends_on macos: :monterey
 
   app "xtool.app"
