@@ -1,6 +1,6 @@
 cask "xtool" do
-  version "1.24.0"
-  sha256 "a56e98d69dea02a97a17e609f0ae8771c57ffaab23f1d62513fd9ada222026b3"
+  version "1.25.0"
+  sha256 "74bb94515dbca637f27d3ac47b1bde5e19b9da3a4735a9fc1d392b203c56ccf8"
 
   url "https://github.com/xtool-org/xtool/releases/download/#{version}/xtool.app.zip"
   name "xtool"
